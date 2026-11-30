@@ -1,0 +1,106 @@
+[
+    {
+        "indice": 0,
+        "fecha": "2026-11-30T00:20:22.783707",
+        "datos": {
+            "mensaje": "BLOQUE GENESIS"
+        },
+        "hash_anterior": "0000000000000000",
+        "nonce": 0,
+        "hash_actual": "80d63bf21ebd6a046c1f04317f26e3f8407da34ffd67aa7e18274462bf5a555f"
+    },
+    {
+        "indice": 1,
+        "fecha": "2026-11-30T00:23:56.326465",
+        "datos": {
+            "sensor": "SENS-TEMP-RACK01",
+            "metrica": "TEMPERATURA_C",
+            "valor": 26.5,
+            "estado": "NORMAL"
+        },
+        "hash_anterior": "80d63bf21ebd6a046c1f04317f26e3f8407da34ffd67aa7e18274462bf5a555f",
+        "nonce": 14,
+        "hash_actual": "00e42333a9a4229d142791589d273552398d5359f9ea9716b3f820ea4a127d3a"
+    },
+    {
+        "indice": 2,
+        "fecha": "2026-11-30T00:23:56.327069",
+        "datos": {
+            "sensor": "SENS-HUM-RACK01",
+            "metrica": "HUMEDAD_PCT",
+            "valor": 48.0,
+            "estado": "NORMAL"
+        },
+        "hash_anterior": "00e42333a9a4229d142791589d273552398d5359f9ea9716b3f820ea4a127d3a",
+        "nonce": 219,
+        "hash_actual": "00f204c23439400260d7c4a3e2babdc1a9a18392b82b41ad5a06a9f24f691bae"
+    },
+    {
+        "indice": 3,
+        "fecha": "2026-11-30T00:23:56.330791",
+        "datos": {
+            "sensor": "SENS-VOLT-UPS01",
+            "metrica": "VOLTAJE_V",
+            "valor": 220.0,
+            "estado": "NORMAL"
+        },
+        "hash_anterior": "00f204c23439400260d7c4a3e2babdc1a9a18392b82b41ad5a06a9f24f691bae",
+        "nonce": 44,
+        "hash_actual": "00cabd43577b444999208b33915713b4f1da0d6ba32e065a601b58659d2bbbd0"
+    },
+    {
+        "indice": 4,
+        "fecha": "2026-11-30T00:29:17.733051",
+        "datos": {
+            "sensor": "SENS-TEMP-RACK01",
+            "metrica": "TEMPERATURA_C",
+            "valor": 29.4,
+            "estado": "ALERTA"
+        },
+        "hash_anterior": "00cabd43577b444999208b33915713b4f1da0d6ba32e065a601b58659d2bbbd0",
+        "nonce": 617,
+        "hash_actual": "001bce6cc97280d653b2b4190928ff47460302d62dbdaaf4d502b8dfa1d1972a"
+    },
+    {
+        "indice": 5,
+        "fecha": "2026-11-30T00:34:57.692504",
+        "datos": {
+            "sensor": "SENS-VOLT-UPS01",
+            "metrica": "VOLTAJE_V",
+            "valor": 205.0,
+            "estado": "ALERTA"
+        },
+        "hash_anterior": "001bce6cc97280d653b2b4190928ff47460302d62dbdaaf4d502b8dfa1d1972a",
+        "nonce": 123,
+        "hash_actual": "0046bb476abccaab732ca2708f87138a6fe08cc852cdb4a0b2ef81868015593d"
+    },
+    {
+        "indice": 6,
+        "fecha": "2026-11-30T00:34:57.698391",
+        "datos": {
+            "sensor": "SENS-VOLT-UPS01",
+            "metrica": "VOLTAJE_V",
+            "valor": 208.0,
+            "estado": "ALERTA"
+        },
+        "hash_anterior": "0046bb476abccaab732ca2708f87138a6fe08cc852cdb4a0b2ef81868015593d",
+        "nonce": 17,
+        "hash_actual": "00bfbf15e84b39ff63e8aaeead10d5acc2bb475adf1c6b09a67d982960638881"
+    },
+    {
+        "indice": 7,
+        "fecha": "2026-11-30T00:39:51.165681",
+        "datos": {
+            "tipo_evento": "INCIDENTE_SLA",
+            "sensor": "SENS-VOLT-UPS01",
+            "metrica": "VOLTAJE_V",
+            "ciclo_1": 205.0,
+            "ciclo_2": 208.0,
+            "umbral": 210.0,
+            "estado": "ALERTA_CRITICA"
+        },
+        "hash_anterior": "00bfbf15e84b39ff63e8aaeead10d5acc2bb475adf1c6b09a67d982960638881",
+        "nonce": 161,
+        "hash_actual": "006ce91b7b3a1505a8f28d14065cf7e4098de044ca31c640e5c19c5fcd713856"
+    }
+]
